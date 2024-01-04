@@ -46,24 +46,23 @@ The focus is on the <u>**fact**</u> that “I saw Titanic” and not on <u>**whe
 ***
 
 ***True in the past and still true now***
-> In English, we use the present perfect simple with the prepositions <u>**for**</u> and <u>**since**</u> when we speak about something that <u>**started in the past and is still true now**</u>. \
-• <u>**For**</u> is used to specify the <u>**duration of time leading up to the present**</u>;\
-• <u>**Since**</u> clarifies the <u>**point in time at which something began**</u>. 
-
->For example:\
-• "I can’t believe Jenny <u>**has lived**</u> in Dubai <u>for**</u> 10 years!"\
+>[Present Perfect]()
+>> In English, we use the present perfect simple with the prepositions <u>**for**</u> and <u>**since**</u> when we speak about something that <u>**started in the past and is still true now**</u>.\
+• <u>**For**</u> is used to specify the <u>**duration of time**</u> leading up to the present.\
+• <u>**Since**</u> clarifies the <u>**point in time**</u> at which something began.\
+\
+For example:\
+• "I can’t believe Jenny <u>**has lived**</u> in Dubai <u>**for**</u> 10 years!"\
 • "He’<u>**s had**</u> that car <u>**since**</u> he was in high school."\
 • "We’<u>**ve known**</u> each other <u>**(for)**</u> our whole lives, but we’<u>**ve only been**</u> friends <u>**since**</u> 2006."\
+\
+Despite specifying a <u>**point in time**</u>, we use the <u>**present perfect**</u> because the information in the sentece <u>**remains true**</u>, <u>**"for"**</u> and <u>**"since"**</u> connect the past to the present.
 
->Despite specifying a point in time, we use the present perfect because the information remains true. <u>**"For"**</u> and <u>**"since"**</u> connect the past to the present.\ Using the <u>**past simple**</u> would alter the meaning of "for" to indicate the <u>**duration of the event before it finished**</u> and <u>**"since"**</u> would be <u>**unusable**</u>.
-
-• "I can’t believe Jenny lived in Dubai for 10 years!" (Jenny no longer lives in Dubai.)\
-• “He had that car in high school.” (He owned it then, but does not now.)\
-• “We knew each other for our whole lives, but we only became friends in 2006.” (The two people are no longer acquainted; perhaps the other person
+>[Past Simple]()
+>>Using the <u>**past simple**</u> would alter the meaning of <u>**"for"**</u> to indicate the <u>**duration of the event before it finished**</u> and <u>**"since"**</u> would be <u>**unusable**</u>.\
+\
+For example:\
+• "I can’t believe Jenny <u>**lived**</u> in Dubai for 10 years!" (Jenny no longer lives in Dubai.)\
+• “He <u>**had**</u> that car in high school.” (He owned it then, but does not now.)\
+• “We <u>**knew**</u> each other for our whole lives, but we only <u>**became**</u> friends in 2006.” (The two people are no longer acquainted; perhaps the other person
 is no longer living.)
-
-
-
-
-
-
